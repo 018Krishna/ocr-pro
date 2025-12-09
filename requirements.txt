@@ -1,0 +1,6 @@
+opencv-python
+numpy
+easyocr
+presidio-analyzer
+presidio-anonymizer
+spacy
